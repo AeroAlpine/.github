@@ -20,6 +20,6 @@
 
 ## Maintainers & community
 
-Maintained by **[Immadie](https://github.com/immadie111-oss)** and **[PingPongPlus](https://github.com/PingPongPlus)**.
+Maintained by **[Immamaster](https://github.com/immadie111-oss)** and **[Niklas](https://github.com/niklasxi)**.
 
 Ideas, bug reports, and contributions are welcome in each project’s repository.
